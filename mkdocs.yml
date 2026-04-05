@@ -1,0 +1,17 @@
+site_name: Akreditasi LAM Infokom
+site_url: https://s1trm.github.io/akreditasi
+theme:
+  name: material
+  palette:
+    primary: black
+    accent: yellow
+  features:
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+
+nav:
+  - standar_unggul.md
+    
